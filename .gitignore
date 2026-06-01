@@ -1,0 +1,16 @@
+# 编译产物
+watermark.exe
+build/
+*.spec
+*.pyc
+__pycache__/
+
+# 运行时文件夹
+input/
+output/
+
+# IDE / 工具
+.claude/
+
+# 不相关文件
+*.xlsx
